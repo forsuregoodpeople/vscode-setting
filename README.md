@@ -25,3 +25,5 @@ This template provides VS Code settings for a focused, polished development expe
 1. Open the `VSCODE-SETTING` folder in VS Code.
 2. Copy `settings.json` to `.vscode/settings.json` to use the configuration in a workspace.
 3. Restart VS Code or reload the window to apply the theme and settings.
+
+```
