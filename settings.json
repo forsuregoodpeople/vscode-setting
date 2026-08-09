@@ -1,0 +1,104 @@
+{
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "workbench.iconTheme": "helium-icon-theme",
+  "workbench.activityBar.location": "hidden",
+  "workbench.statusBar.visible": false,
+  "workbench.editor.tabSizing": "shrink",
+  "workbench.editor.showIcons": true,
+  "workbench.tree.indent": 32,
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.browser.openLocalhostLinks": true,
+  "workbench.browser.showInTitleBar": true,
+
+  "window.commandCenter": false,
+  "window.title": " ${activeRepositoryBranchName}  •  ${activeRepositoryName}  —  ${activeEditorShort}",
+
+  "editor.fontFamily": "JetBrainsMono Nerd Font",
+  "editor.fontWeight": "450",
+  "editor.fontLigatures": true,
+  "editor.letterSpacing": 0.2,
+  "editor.lineHeight": 28,
+
+  "editor.padding.top": 18,
+  "editor.padding.bottom": 18,
+  "editor.mouseWheelZoom": true,
+  "editor.smoothScrolling": true,
+  "editor.scrollBeyondLastLine": true,
+  "editor.wordWrap": "off",
+
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorStyle": "line",
+  "editor.cursorWidth": 2,
+
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": true,
+  "editor.renderWhitespace": "selection",
+  "editor.renderLineHighlight": "none",
+  "editor.guides.indentation": true,
+  "editor.guides.highlightActiveIndentation": true,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+
+  "breadcrumbs.enabled": false,
+
+  "explorer.compactFolders": false,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+
+  "terminal.integrated.fontFamily": "'JetBrains Mono', monospace",
+  "terminal.integrated.fontSize": 13,
+  "terminal.integrated.lineHeight": 1.3,
+  "terminal.integrated.commandsToSkipShell": [
+    "runCommands",
+    "workbench.action.toggleSidebarVisibility",
+    "workbench.action.toggleAuxiliaryBar",
+    "workbench.action.toggleEditorVisibility",
+    "workbench.action.toggleMaximizedPanel"
+  ],
+
+  "git.decorations.enabled": true,
+  "scm.diffDecorations": "all",
+  "scm.diffDecorationsGutterAction": "diff",
+
+  "diffEditor.renderSideBySide": true,
+  "diffEditor.renderGutterMenu": true,
+  "diffEditor.hideUnchangedRegions.enabled": true,
+
+  "chat.editing.autoAccept": false,
+  "sessions.changes.openSingleFileDiff": true,
+
+  "errorLens.enabled": true,
+  "errorLens.messageEnabled": false,
+  "errorLens.gutterIconsEnabled": true,
+  "errorLens.gutterIconSet": "circle",
+  "errorLens.gutterIconSize": "80%",
+  "errorLens.statusBarMessageEnabled": false,
+  "errorLens.codeLensEnabled": false,
+  "errorLens.enabledDiagnosticLevels": [
+    "error",
+    "warning"
+  ],
+
+  "workbench.colorCustomizations": {
+    "tree.indentGuidesStroke": "#E5C07B",
+    "tree.inactiveIndentGuidesStroke": "#5C5138",
+    "sideBarSectionHeader.background": "#262A33",
+    "sideBarSectionHeader.foreground": "#E5C07B",
+    "list.hoverBackground": "#2B303B",
+    "list.activeSelectionBackground": "#323846",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "editorGutter.addedBackground": "#50FA7B",
+    "editorGutter.modifiedBackground": "#FFD166",
+    "editorGutter.deletedBackground": "#FF5555",
+    "diffEditor.insertedTextBackground": "#2E5E3A80",
+    "diffEditor.removedTextBackground": "#7A303080",
+    "statusBar.background": "default"
+  },
+
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "redhat.telemetry.enabled": true
+}
